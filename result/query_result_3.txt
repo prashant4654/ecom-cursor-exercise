@@ -1,0 +1,26 @@
+Statement 1:
+country_name | region | total_orders | total_revenue
+Mexico | Americas | 2 | 4911.68
+Austria | Europe | 2 | 4191.5
+Bolivia | Americas | 1 | 3865.3999999999996
+Peru | Americas | 3 | 3643.27
+Kuwait | MEA | 3 | 3396.62
+Sweden | Europe | 2 | 2367.07
+Colombia | Americas | 1 | 2117.6
+Italy | Europe | 2 | 1994.15
+Switzerland | Europe | 2 | 1888.68
+Malaysia | APAC | 2 | 1774.78
+United Kingdom | Europe | 2 | 1758.83
+Turkey | MEA | 1 | 1674.35
+Australia | APAC | 2 | 1343.1100000000001
+Taiwan | APAC | 1 | 1324.08
+Qatar | MEA | 1 | 1282.02
+Panama | Americas | 1 | 1224.3
+Saudi Arabia | MEA | 1 | 1063.3799999999999
+Japan | APAC | 1 | 964.3199999999999
+Denmark | Europe | 1 | 840.03
+Nigeria | MEA | 1 | 760.3
+Ecuador | Americas | 1 | 565.11
+China | APAC | 1 | 523.71
+Thailand | APAC | 1 | 279.36
+

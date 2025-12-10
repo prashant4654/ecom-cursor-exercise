@@ -1,0 +1,13 @@
+Statement 1:
+order_id | order_date | customer_full_name | product_name | category_name | quantity | unit_price | line_total
+14 | 2025-11-28 | Lane Evans | Essential Bundle 56 | Collectibles | 3 | 321.44 | 964.3199999999999
+63 | 2025-11-17 | Micah Taylor | Classic Gadget 4 | Cycling | 4 | 174.7 | 698.8
+63 | 2025-11-17 | Micah Taylor | Eco Gadget 72 | Smart Home | 2 | 348.4 | 696.8
+63 | 2025-11-17 | Micah Taylor | Eco Pack 12 | Running | 4 | 180.5 | 722.0
+90 | 2025-11-01 | Jesse White | Eco Kit 36 | Office Supplies | 5 | 14.97 | 74.85000000000001
+90 | 2025-11-01 | Jesse White | Eco Bundle 52 | Movies | 3 | 255.23 | 765.6899999999999
+28 | 2025-10-12 | Morgan Miller | Pro Kit 59 | Collectibles | 3 | 175.38 | 526.14
+28 | 2025-10-12 | Morgan Miller | Premium Pack 60 | Home & Kitchen | 3 | 385.78 | 1157.34
+76 | 2025-10-09 | Bailey Sanchez | Classic Pack 35 | Office Supplies | 3 | 427.34 | 1282.02
+3 | 2025-09-18 | Morgan Brown | Classic Pack 35 | Office Supplies | 5 | 29.71 | 148.55
+

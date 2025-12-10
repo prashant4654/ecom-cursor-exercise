@@ -1,0 +1,7 @@
+Statement 1:
+payment_method | total_transactions | total_revenue
+Bank Transfer | 12 | 16320.99
+PayPal | 9 | 12339.14
+Gift Card | 12 | 12275.06
+Credit Card | 2 | 2818.46
+

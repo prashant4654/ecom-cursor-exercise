@@ -1,0 +1,62 @@
+Statement 1:
+order_id
+2
+5
+9
+18
+20
+21
+27
+31
+33
+38
+42
+45
+46
+47
+48
+55
+58
+61
+65
+66
+72
+77
+78
+79
+82
+86
+88
+
+Statement 2:
+payment_id | order_id
+No rows returned.
+
+Statement 3:
+product_id | product_name
+1 | Premium Gadget 1
+5 | Eco Gadget 5
+8 | Classic Bundle 8
+9 | Classic Kit 9
+13 | Essential Bundle 13
+14 | Pro Gadget 14
+17 | Premium Kit 17
+18 | Premium Kit 18
+19 | Classic Pack 19
+22 | Essential Pack 22
+23 | Essential Gadget 23
+25 | Pro Bundle 25
+26 | Pro Bundle 26
+28 | Essential Set 28
+34 | Pro Gadget 34
+49 | Premium Gadget 49
+50 | Classic Pack 50
+54 | Essential Set 54
+58 | Classic Gadget 58
+64 | Premium Set 64
+65 | Essential Bundle 65
+67 | Pro Set 67
+70 | Pro Kit 70
+75 | Essential Set 75
+79 | Classic Bundle 79
+

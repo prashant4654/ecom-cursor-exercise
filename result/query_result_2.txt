@@ -1,0 +1,13 @@
+Statement 1:
+product_name | total_units_sold | total_revenue
+Premium Bundle 77 | 13 | 4789.28
+Classic Pack 35 | 13 | 3460.67
+Classic Set 39 | 5 | 2475.6
+Premium Kit 63 | 7 | 2319.27
+Premium Gadget 76 | 7 | 2110.99
+Eco Bundle 37 | 7 | 2041.6599999999999
+Classic Bundle 69 | 5 | 2009.7
+Eco Gadget 72 | 6 | 1925.2
+Classic Kit 47 | 5 | 1903.3000000000002
+Essential Gadget 73 | 10 | 1884.6000000000001
+

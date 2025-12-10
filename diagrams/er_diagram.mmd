@@ -1,0 +1,54 @@
+classDiagram
+    class COUNTRIES {
+        +country_code : string <<PK>>
+        country_name : string
+        region : string
+    }
+
+    class CATEGORIES {
+        +category_id : int <<PK>>
+        category_name : string
+    }
+
+    class CUSTOMERS {
+        +customer_id : int <<PK>>
+        first_name : string
+        last_name : string
+        email : string <<UNIQUE>>
+        country_code : string <<FK>>
+    }
+
+    class PRODUCTS {
+        +product_id : int <<PK>>
+        product_name : string
+        category_id : int <<FK>>
+    }
+
+    class ORDERS {
+        +order_id : int <<PK>>
+        customer_id : int <<FK>>
+        order_date : string
+    }
+
+    class ORDER_ITEMS {
+        +order_item_id : int <<PK>>
+        order_id : int <<FK>>
+        product_id : int <<FK>>
+        quantity : int
+        unit_price : float
+    }
+
+    class PAYMENTS {
+        +payment_id : int <<PK>>
+        order_id : int <<FK>>
+        payment_date : string
+        payment_method : string
+        payment_status : string
+    }
+
+    COUNTRIES "1" --> "many" CUSTOMERS
+    CATEGORIES "1" --> "many" PRODUCTS
+    CUSTOMERS "1" --> "many" ORDERS
+    ORDERS "1" --> "many" ORDER_ITEMS
+    PRODUCTS "1" --> "many" ORDER_ITEMS
+    ORDERS "1" --> "many" PAYMENTS
